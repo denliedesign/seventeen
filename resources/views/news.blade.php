@@ -12,7 +12,8 @@
 
     <div class="bg-white">
         <div class="container pb-5 pt-5">
-            <div class="row row-cols-2 row-cols-sm-2 row-cols-md-4 row-cols-lg-4"><x-article slug="2026-oct" date="October 2026" />
+            <div class="row row-cols-2 row-cols-sm-2 row-cols-md-4 row-cols-lg-4"><x-article slug="2026-nov" date="November 2026" />
+<x-article slug="2026-oct" date="October 2026" />
 <x-article slug="2026-sep" date="September 2026" />
 <x-article slug="2026-aug" date="August 2026" />
 <x-article slug="2026-jun" date="Summer 2026" />
